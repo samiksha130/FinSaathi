@@ -1,0 +1,65 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 2316 >>
+stream
+BT
+/F1 9 Tf
+40 760 Td
+14 TL
+(SYNTHETIC DEMO STATEMENT - NOT A REAL BANK DOCUMENT) Tj
+T* (DEMO HDFC BANK - REGALIA GOLD CREDIT CARD STATEMENT) Tj
+T* (Cardholder: Vikram Malhotra \(Synthetic Demo\)   Card Ending: XXXX-XXXX-XXXX-4892) Tj
+T* (Statement Period: 16 Sep 2024 to 15 Oct 2024   Statement Date: 15 Oct 2024   Due Date: 18 Oct 2024) Tj
+T* (Credit Limit: INR 600,000.00   Available Credit: INR 451,750.00) Tj
+T* (--------------------------------------------------------------------------------------) Tj
+T* (ACCOUNT SUMMARY \(INR\)) Tj
+T* (Previous Balance:          18,500.00) Tj
+T* (Payments & Credits:       -18,500.00) Tj
+T* (Purchases & Debits:       143,707.00) Tj
+T* (Finance & Forex Fees:       3,850.00) Tj
+T* (Statutory Taxes \(IGST 18%\):   693.00) Tj
+T* (TOTAL AMOUNT DUE:         148,250.00   \(Minimum Amount Due: 7,412.00\)) Tj
+T* (Current Unbilled Outstanding \(post-statement\): 151,490.00) Tj
+T* (--------------------------------------------------------------------------------------) Tj
+T* (ITEMIZED TRANSACTIONS \(PAGE 1\)) Tj
+T* (24/09/2024  NEFT AUTOPAY PAYMENT RECEIVED - THANK YOU              18,500.00 Cr  [PAYMENT]) Tj
+T* (28/09/2024  ZOMATO ONLINE ORDERING GURGAON                            840.00 Dr  [DEBIT]) Tj
+T* (01/10/2024  OVERSEAS MARKUP & FINANCE CHARGES                       3,850.00 Dr  [FEE]) Tj
+T* (01/10/2024  IGST 18% ON FINANCE & MARKUP CHARGES                      693.00 Dr  [TAX]) Tj
+T* (04/10/2024  POS MUMBAI METRO TERMINAL #MM409 \(09:12 IST\)            1,200.00 Dr  [DEBIT]) Tj
+T* (04/10/2024  POS MUMBAI METRO TERMINAL #MM409 \(09:16 IST\)            1,200.00 Dr  [DEBIT]) Tj
+T* (08/10/2024  CROMA ELECTRONICS BANDRA MUMBAI \(12M EMI\)              45,999.00 Dr  [DEBIT]) Tj
+T* (11/10/2024  RETAIL & TRAVEL AGGREGATE SPENDS \(34 ITEMS\)            76,018.00 Dr  [DEBIT]) Tj
+T* (12/10/2024  AMAZON WEB SERVICES AWS EMEA \(USD 200 @ 83.44 + FX\)    18,450.00 Dr  [DEBIT]) Tj
+T* (21/09/2024  HPCL FUEL SURCHARGE 1%                                    250.00 Dr  [FEE]) Tj
+T* (21/09/2024  HPCL FUEL SURCHARGE WAIVER CREDIT                         250.00 Cr  [REFUND]) Tj
+T* (--------------------------------------------------------------------------------------) Tj
+T* (NOTE: Synthetic training fixture for FinSaathi hackathon demo reconciliation parity.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000309 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2677
+%%EOF

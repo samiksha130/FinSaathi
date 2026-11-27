@@ -1,0 +1,6 @@
+{
+  "name": "FinSaathi",
+  "description": "AI-powered financial intelligence, statement reconciliation, and pre-payment threat protection platform for India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

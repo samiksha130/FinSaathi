@@ -1,0 +1,50 @@
+[
+  {
+    "id": "electricity-disconnection-sms",
+    "label": "Electricity Disconnection SMS (Synthetic High-Risk Demo)",
+    "amount": "25000.00",
+    "currency": "INR",
+    "recipient_ref": "demo-power-helpdesk92@demoaxis",
+    "first_time_payee": true,
+    "stated_purpose": "Urgent Electricity Bill Disconnection Warning",
+    "contact_channel": "SMS",
+    "user_context": "Caller claimed power will be disconnected at 9:30 PM unless paid immediately to this personal VPA.",
+    "message_text": "URGENT: Dear Customer, Your Electricity power will be disconnected tonight at 9:30 PM from the power office because your previous month bill was not updated. Immediately call Mr. Sharma at 9999000123 and install QuickSupport or pay Rs 25,000 immediately to upi: demo-power-helpdesk92@demoaxis. Do not share this message."
+  },
+  {
+    "id": "kyc-otp-coercion",
+    "label": "Bank KYC Block & OTP Coercion (Synthetic High-Risk Demo)",
+    "amount": "12500.00",
+    "currency": "INR",
+    "recipient_ref": "demo-kyc-verify77@demoybl",
+    "first_time_payee": true,
+    "stated_purpose": "Bank Account Blocked / PAN Re-KYC Update",
+    "contact_channel": "WhatsApp",
+    "user_context": "Received WhatsApp warning threatening account freeze in 30 minutes.",
+    "message_text": "ALERT: Your bank account will be frozen in 30 minutes due to expired PAN KYC. Share the 6-digit OTP received on SMS and send refundable verification transfer of Rs 12,500 to demo-kyc-verify77@demoybl via link http://kyc-update-demo.invalid/verify"
+  },
+  {
+    "id": "olx-reverse-qr",
+    "label": "OLX Buyer Reverse-Payment QR Trap (Synthetic High-Risk Demo)",
+    "amount": "18000.00",
+    "currency": "INR",
+    "recipient_ref": "demo-clearing-qr99@demoicici",
+    "first_time_payee": true,
+    "stated_purpose": "OLX / Quikr Buyer QR Deposit Request",
+    "contact_channel": "OLX / Quikr",
+    "user_context": "Buyer claims scanning QR and entering UPI PIN will credit advance payment into my bank.",
+    "message_text": "Sir I am buying your sofa on OLX. My office account cannot transfer directly so scan this QR code and enter your UPI PIN to receive Rs 18,000 instant credit into your account right now."
+  },
+  {
+    "id": "benign-retail-merchant",
+    "label": "Routine Local Retail Store Payment (Synthetic Safe Baseline)",
+    "amount": "850.00",
+    "currency": "INR",
+    "recipient_ref": "demo-freshmart-koramangala@demohdfc",
+    "first_time_payee": false,
+    "stated_purpose": "Monthly Grocery Order Payment",
+    "contact_channel": "In-Person / Known Store",
+    "user_context": "Paying regular neighborhood grocery store at pickup counter.",
+    "message_text": "Hi, your grocery order #412 for Rs 850 is packed and ready at FreshMart counter. Pay at pickup via our regular store UPI."
+  }
+]

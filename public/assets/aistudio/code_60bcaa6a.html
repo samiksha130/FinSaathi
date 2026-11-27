@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0b1326;color:#dae2fd;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed-dim": "#ffb3ad", "inverse-surface": "#dae2fd", "surface-bright": "#31394d", "on-tertiary-fixed": "#410004", "surface-variant": "#2d3449", "on-tertiary-fixed-variant": "#930013", "tertiary-container": "#ff7d76", "on-surface-variant": "#bbcac6", "on-error-container": "#ffdad6", "on-background": "#dae2fd", "on-secondary-container": "#5b3800", "background": "#0b1326", "on-error": "#690005", "surface-container-highest": "#2d3449", "primary": "#4fdbc8", "surface-container-high": "#222a3d", "on-secondary-fixed": "#2a1700", "on-secondary": "#472a00", "on-primary-fixed": "#00201c", "tertiary": "#ffb3ad", "on-primary-container": "#00423b", "primary-fixed": "#71f8e4", "secondary": "#ffb95f", "surface-container": "#171f33", "surface": "#0b1326", "surface-tint": "#4fdbc8", "surface-container-low": "#131b2e", "primary-container": "#14b8a6", "secondary-container": "#ee9800", "inverse-on-surface": "#283044", "secondary-fixed": "#ffddb8", "error": "#ffb4ab", "tertiary-fixed": "#ffdad7", "on-secondary-fixed-variant": "#653e00", "outline-variant": "#3c4947", "on-surface": "#dae2fd", "primary-fixed-dim": "#4fdbc8", "on-primary": "#003731", "error-container": "#93000a", "surface-dim": "#0b1326", "on-tertiary": "#68000a", "inverse-primary": "#006b5f", "on-primary-fixed-variant": "#005048", "outline": "#859490", "surface-container-lowest": "#060e20", "secondary-fixed-dim": "#ffb95f", "on-tertiary-container": "#7b000e" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "margin": "1rem", "space-xl": "1.5rem", "margin-desktop": "2.5rem", "gutter": "1rem", "space-sm": "0.5rem", "space-2xl": "2rem", "space-md": "0.75rem", "space-2xs": "0.25rem", "space-lg": "1rem", "gutter-desktop": "1.5rem", "space-xs": "0.375rem", "margin-tablet": "1.5rem" }, "fontFamily": { "headline-lg-mobile": ["Space Grotesk"], "headline-xl": ["Space Grotesk"], "body-lg": ["Hanken Grotesk"], "body-md": ["Hanken Grotesk"], "body-sm": ["Hanken Grotesk"], "label-numeric": ["JetBrains Mono"], "label-code": ["JetBrains Mono"], "headline-lg": ["Space Grotesk"], "headline-md": ["Space Grotesk"], "label-badge": ["JetBrains Mono"], "title-md": ["Hanken Grotesk"], "headline-xl-mobile": ["Space Grotesk"] }, "fontSize": { "headline-lg-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}], "label-numeric": ["15px", {"lineHeight": "20px", "letterSpacing": "-0.01em", "fontWeight": "500"}], "label-code": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}], "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "600"}], "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "600"}], "label-badge": ["11px", {"lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600"}], "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "600"}], "headline-xl-mobile": ["30px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><img alt="FinSaathi Brand Mark" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrD5bG1-G1UsSTVXDWlKQZ1g4sLH1zvyFLEVBGQqltE-dGF41ltZANHAfODDmXxz6YEnGmLoMssGEqEzL8k7F0iGJS-5XkFfdHfwfl9QsRDOIS8PZ5bKTsjIUcTRX17ND8t-RW2nAYZKiD9Rg5HnyOdfdlUmJwnW7z9h38wHvWNzSJtxXeMjtEqVtIpsJSFKzCoD_VVvBJjKmXKrTREPw-Zp0AVdvRYFFmy8SDn6zpkpUQ"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-md text-title-md text-on-surface tracking-tight leading-none truncate">FinSaathi</span><span class="font-label-badge text-label-badge bg-primary-container/20 text-primary px-1.5 py-0.5 rounded tracking-wider uppercase font-semibold leading-none">AI Protection</span></div><span class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">Paysentry</span></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="Alerts" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors relative"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface"></span></button><a class="w-11 h-11 flex items-center justify-center" data-path="account-profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQwacN6dkVQAWTXT3jpMteQcGbdTxMWL6hzC5FJNUbwlSrZxUfXlTwL5dywgWZ8Ke6vowEKx1QMN0_HN5DeYE2GywSeyhee12B8nx8T6_5Kug7C78NXaFnvmRAPzp2wcjcOIUgpUAHUUlHEmcHepNXWsqW-yGAs8bTxL0SWvgeOZLh0qeyhucVT5bqMl-W2obVMCiwBzBoGFjMJ3wq5agv7ha7t8vMuLmYRNviCXMc"/></a></div></div></header><main class="flex flex-col relative w-full pt-16 pb-20 bg-surface"><div class="flex flex-col w-full px-margin pb-space-2xl space-y-space-lg">
+<!-- Disclaimer Simulation Banner -->
+<div class="bg-surface-container-high rounded-lg p-space-md flex items-start gap-space-sm shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[20px] flex-shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">info</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-badge text-label-badge uppercase tracking-wider text-secondary font-semibold">Simulation Sandbox Mode</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug mt-0.5">
+        Sample Simulation Environment. FinSaathi does not execute bank transfers or connect to UPI switches.
+      </p>
+</div>
+</div>
+<!-- Header Guidance Module -->
+<div class="flex flex-col space-y-space-2xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">shield_person</span>
+<span class="font-label-badge text-label-badge text-primary uppercase font-bold tracking-widest">Real-time AI Guard</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-semibold tracking-tight">
+      PaySentry Pre-Payment Threat Check
+    </h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+      Verify UPI IDs, payment links, and suspicious transaction messages before you authorize payment.
+    </p>
+</div>
+<!-- Interactive Input Card -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-md space-y-space-lg">
+<!-- Header of Card -->
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">lock_reset</span>
+<span class="font-label-badge text-label-badge uppercase text-primary font-semibold">Payment Payload Parameters</span>
+</div>
+<span class="font-label-code text-label-code text-outline uppercase">MANDATORY SCAN</span>
+</div>
+<!-- Payment Amount -->
+<div class="flex flex-col space-y-space-2xs">
+<label class="font-body-sm text-body-sm text-on-surface-variant flex items-center justify-between" for="payment-amount">
+<span>Payment Amount Required</span>
+<span class="font-label-code text-label-code text-secondary font-medium">INR Vector Analysis</span>
+</label>
+<div class="relative flex items-center bg-surface-container-low rounded-lg shadow-inner">
+<span class="absolute left-space-md font-label-numeric text-label-numeric text-primary font-bold select-none">₹</span>
+<input class="w-full bg-transparent pl-8 pr-space-md py-space-sm font-label-numeric text-label-numeric text-on-surface focus:outline-none focus:bg-surface-container-highest transition-colors rounded-lg placeholder-outline" id="payment-amount" placeholder="0.00" type="text" value="25,000.00"/>
+</div>
+</div>
+<!-- Recipient Reference / VPA -->
+<div class="flex flex-col space-y-space-2xs">
+<label class="font-body-sm text-body-sm text-on-surface-variant flex items-center justify-between" for="recipient-vpa">
+<span>Recipient Virtual Payment Address (VPA) / Phone</span>
+<span class="font-label-code text-label-code text-error font-medium">Unverified ID</span>
+</label>
+<div class="relative flex items-center bg-surface-container-low rounded-lg shadow-inner">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] absolute left-space-md">alternate_email</span>
+<input class="w-full bg-transparent pl-9 pr-space-md py-space-sm font-label-code text-label-code text-on-surface focus:outline-none focus:bg-surface-container-highest transition-colors rounded-lg placeholder-outline" id="recipient-vpa" placeholder="name@upi or +91 9XXXXXXXXX" type="text" value="power-bill-helpdesk92@okaxis"/>
+</div>
+</div>
+<!-- First Time Payee Alert Banner/Toggle -->
+<div class="bg-secondary/10 rounded-lg p-space-md flex items-center justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-secondary text-[22px] flex-shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">warning</span>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-body-md text-secondary font-semibold leading-tight">First-Time Payee Alert</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">Yes, this is a first-time beneficiary account</span>
+</div>
+</div>
+<button aria-checked="true" class="w-12 h-6 rounded-full bg-secondary p-0.5 transition-colors relative flex-shrink-0 flex items-center justify-end" id="payee-toggle" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-on-secondary shadow-md transform transition-transform"></span>
+</button>
+</div>
+<!-- Stated Purpose Context Dropdown -->
+<div class="flex flex-col space-y-space-2xs">
+<label class="font-body-sm text-body-sm text-on-surface-variant" for="context-selector">
+        Stated Purpose / Social Engineering Vector
+      </label>
+<div class="relative bg-surface-container-low rounded-lg">
+<select class="w-full bg-transparent text-on-surface font-body-md text-body-md py-space-sm pl-space-md pr-10 rounded-lg appearance-none focus:outline-none focus:bg-surface-container-highest transition-colors" id="context-selector">
+<option class="bg-surface-container-high text-on-surface" selected="" value="electricity">Urgent Electricity Bill Disconnection Warning</option>
+<option class="bg-surface-container-high text-on-surface" value="wfh">Part-time YouTube Rating / WFH Task Offer</option>
+<option class="bg-surface-container-high text-on-surface" value="courier">Customs Clearance / Trapped Package Fee</option>
+<option class="bg-surface-container-high text-on-surface" value="olx">Army Personnel OLX Buyer / QR Barcode Deposit</option>
+<option class="bg-surface-container-high text-on-surface" value="kyc">Bank Account Blocked / PAN Re-KYC Update</option>
+</select>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute right-space-md top-1/2 -translate-y-1/2 pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Contact Channel Selector -->
+<div class="flex flex-col space-y-space-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Origin Contact Channel</span>
+<div class="flex flex-wrap gap-space-xs" id="channel-group">
+<button class="px-space-md py-1.5 rounded-full font-label-badge text-label-badge bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-1.5" data-channel="WhatsApp message" type="button">
+<span class="material-symbols-outlined text-[14px]">chat</span>
+<span>WhatsApp</span>
+</button>
+<button class="px-space-md py-1.5 rounded-full font-label-badge text-label-badge bg-primary text-on-primary font-bold transition-all flex items-center gap-1.5 shadow-sm" data-channel="SMS" type="button">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">sms</span>
+<span>SMS</span>
+</button>
+<button class="px-space-md py-1.5 rounded-full font-label-badge text-label-badge bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-1.5" data-channel="Telegram" type="button">
+<span class="material-symbols-outlined text-[14px]">send</span>
+<span>Telegram</span>
+</button>
+<button class="px-space-md py-1.5 rounded-full font-label-badge text-label-badge bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-1.5" data-channel="Olx/Quikr" type="button">
+<span class="material-symbols-outlined text-[14px]">storefront</span>
+<span>OLX / Quikr</span>
+</button>
+<button class="px-space-md py-1.5 rounded-full font-label-badge text-label-badge bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-1.5" data-channel="Phone Call" type="button">
+<span class="material-symbols-outlined text-[14px]">call</span>
+<span>Voice Call</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Scam Evidence Ingestion Area -->
+<div class="bg-surface-container rounded-xl p-space-lg shadow-md space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">content_paste_search</span>
+<span class="font-label-badge text-label-badge uppercase text-secondary font-semibold">Evidence Payload</span>
+</div>
+<span class="font-label-code text-label-code text-primary bg-primary-container/20 px-2 py-0.5 rounded">NLP Extraction</span>
+</div>
+<!-- Dual-Mode Tabs -->
+<div class="flex bg-surface-container-low p-1 rounded-lg">
+<button class="flex-1 py-1.5 text-center font-body-sm text-body-sm font-semibold rounded-lg bg-surface-container-highest text-primary shadow-sm transition-all flex items-center justify-center gap-1" id="tab-paste" type="button">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span>Paste Message Text</span>
+</button>
+<button class="flex-1 py-1.5 text-center font-body-sm text-body-sm font-medium rounded-lg text-on-surface-variant hover:text-on-surface transition-all flex items-center justify-center gap-1" id="tab-upload" type="button">
+<span class="material-symbols-outlined text-[16px]">screenshot</span>
+<span>Upload Screenshot</span>
+</button>
+</div>
+<!-- Text Area Container -->
+<div class="space-y-space-xs" id="text-mode-container">
+<div class="relative bg-surface-container-low rounded-lg p-space-sm">
+<textarea class="w-full bg-transparent font-label-code text-label-code text-on-surface placeholder-outline focus:outline-none resize-none leading-relaxed" id="evidence-text" placeholder="Paste raw SMS, WhatsApp note or payment link here..." rows="4">URGENT: Dear Customer, Your Electricity power will be disconnected tonight at 9:30 PM from the power office because your previous month bill was not updated. Immediately contact our electricity officer Mr. Sharma at 9821098452 or pay ₹15 immediately at upi: power-bill-helpdesk92@okaxis to stop disconnect.</textarea>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-code text-label-code text-on-surface-variant/70 text-[10px]">Heuristic token count: 48</span>
+<button class="font-label-code text-label-code text-primary hover:underline text-[10px]" id="clear-text-btn" type="button">Clear Text</button>
+</div>
+</div>
+</div>
+<!-- Screenshot Upload Container (Initially hidden for tab toggling) -->
+<div class="hidden flex-col items-center justify-center bg-surface-container-low rounded-lg p-space-xl text-center space-y-space-sm" id="upload-mode-container">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">cloud_upload</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-body-md text-on-surface font-semibold">Drop payment screen or tap to browse</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Supports PNG, JPG, or PDF screenshots up to 10MB</span>
+</div>
+<button class="bg-surface-container-highest text-primary font-body-sm text-body-sm px-space-md py-1.5 rounded-lg font-semibold hover:bg-surface-variant transition-colors" type="button">
+        Select Device Screenshot
+      </button>
+</div>
+<!-- Quick Preset Buttons -->
+<div class="space-y-space-2xs">
+<span class="font-label-code text-label-code text-on-surface-variant uppercase tracking-wide">Test with known Indian threat vectors:</span>
+<div class="flex flex-col gap-space-xs">
+<button class="w-full bg-surface-container-low hover:bg-surface-container-highest text-left p-space-xs rounded-lg transition-colors flex items-center justify-between" id="preset-elec" type="button">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-secondary text-[16px]">bolt</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Electricity SMS Scam (Maharashtra / BESCOM fake)</span>
+</div>
+<span class="font-label-badge text-[10px] text-secondary bg-secondary/10 px-1.5 py-0.5 rounded font-mono">HIGH RISK</span>
+</button>
+<button class="w-full bg-surface-container-low hover:bg-surface-container-highest text-left p-space-xs rounded-lg transition-colors flex items-center justify-between" id="preset-wfh" type="button">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-primary text-[16px]">work</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Work-From-Home Telegram Deposit Task</span>
+</div>
+<span class="font-label-badge text-[10px] text-primary bg-primary/10 px-1.5 py-0.5 rounded font-mono">PYRAMID</span>
+</button>
+<button class="w-full bg-surface-container-low hover:bg-surface-container-highest text-left p-space-xs rounded-lg transition-colors flex items-center justify-between" id="preset-qr" type="button">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-error text-[16px]">qr_code_scanner</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">OLX Buyer "Reverse Payment" QR Trap</span>
+</div>
+<span class="font-label-badge text-[10px] text-error bg-error/10 px-1.5 py-0.5 rounded font-mono">REVERSE PIN</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Primary Scan Action Area -->
+<div class="flex flex-col space-y-space-sm pt-space-xs">
+<button class="relative group w-full bg-primary-container hover:bg-primary transition-all duration-300 py-space-md px-space-lg rounded-xl text-on-primary font-headline-md text-title-md font-semibold tracking-wide flex items-center justify-center gap-space-sm shadow-xl overflow-hidden cursor-pointer active:scale-[0.99]" id="run-analysis-cta" type="button">
+<!-- Subtle radar wave effect -->
+<span class="absolute inset-0 bg-primary/20 animate-pulse pointer-events-none"></span>
+<span class="material-symbols-outlined text-[24px] flex-shrink-0 animate-bounce" style="font-variation-settings: 'FILL' 1;">security</span>
+<span class="relative z-10">Run PaySentry Multi-Vector Analysis</span>
+<span class="material-symbols-outlined text-[20px] relative z-10 transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+<div class="flex items-center justify-center gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px] text-primary">verified_user</span>
+<span class="font-label-code text-label-code">Zero Trust Payload Sanitization Protocol · FinSaathi AI Core</span>
+</div>
+</div>
+</div>
+<script>
+  // UI Interactive Handlers
+  const payeeToggle = document.getElementById('payee-toggle');
+  let isFirstTime = true;
+  if (payeeToggle) {
+    payeeToggle.addEventListener('click', () => {
+      isFirstTime = !isFirstTime;
+      payeeToggle.setAttribute('aria-checked', isFirstTime.toString());
+      const thumb = payeeToggle.querySelector('span');
+      if (isFirstTime) {
+        payeeToggle.className = 'w-12 h-6 rounded-full bg-secondary p-0.5 transition-colors relative flex-shrink-0 flex items-center justify-end';
+        if (thumb) thumb.className = 'w-5 h-5 rounded-full bg-on-secondary shadow-md transform transition-transform';
+      } else {
+        payeeToggle.className = 'w-12 h-6 rounded-full bg-surface-container-highest p-0.5 transition-colors relative flex-shrink-0 flex items-center justify-start';
+        if (thumb) thumb.className = 'w-5 h-5 rounded-full bg-outline shadow-md transform transition-transform';
+      }
+    });
+  }
+
+  // Dual mode tabs
+  const tabPaste = document.getElementById('tab-paste');
+  const tabUpload = document.getElementById('tab-upload');
+  const textMode = document.getElementById('text-mode-container');
+  const uploadMode = document.getElementById('upload-mode-container');
+
+  if (tabPaste && tabUpload && textMode && uploadMode) {
+    tabPaste.addEventListener('click', () => {
+      tabPaste.className = 'flex-1 py-1.5 text-center font-body-sm text-body-sm font-semibold rounded-lg bg-surface-container-highest text-primary shadow-sm transition-all flex items-center justify-center gap-1';
+      tabUpload.className = 'flex-1 py-1.5 text-center font-body-sm text-body-sm font-medium rounded-lg text-on-surface-variant hover:text-on-surface transition-all flex items-center justify-center gap-1';
+      textMode.classList.remove('hidden');
+      uploadMode.classList.add('hidden');
+    });
+
+    tabUpload.addEventListener('click', () => {
+      tabUpload.className = 'flex-1 py-1.5 text-center font-body-sm text-body-sm font-semibold rounded-lg bg-surface-container-highest text-primary shadow-sm transition-all flex items-center justify-center gap-1';
+      tabPaste.className = 'flex-1 py-1.5 text-center font-body-sm text-body-sm font-medium rounded-lg text-on-surface-variant hover:text-on-surface transition-all flex items-center justify-center gap-1';
+      uploadMode.classList.remove('hidden');
+      textMode.classList.add('hidden');
+    });
+  }
+
+  // Presets loader
+  const evidenceInput = document.getElementById('evidence-text');
+  const vpaInput = document.getElementById('recipient-vpa');
+  const amountInput = document.getElementById('payment-amount');
+  const contextSelect = document.getElementById('context-selector');
+
+  const presetElec = document.getElementById('preset-elec');
+  const presetWfh = document.getElementById('preset-wfh');
+  const presetQr = document.getElementById('preset-qr');
+
+  if (presetElec && evidenceInput && vpaInput && amountInput && contextSelect) {
+    presetElec.addEventListener('click', () => {
+      evidenceInput.value = 'URGENT: Dear Customer, Your Electricity power will be disconnected tonight at 9:30 PM from the power office because your previous month bill was not updated. Immediately contact our electricity officer Mr. Sharma at 9821098452 or pay ₹15 immediately at upi: power-bill-helpdesk92@okaxis to stop disconnect.';
+      vpaInput.value = 'power-bill-helpdesk92@okaxis';
+      amountInput.value = '25,000.00';
+      contextSelect.value = 'electricity';
+    });
+  }
+
+  if (presetWfh && evidenceInput && vpaInput && amountInput && contextSelect) {
+    presetWfh.addEventListener('click', () => {
+      evidenceInput.value = 'Congratulations! You are selected for Global Media Task evaluation. Earn ₹4500 daily by liking 3 Google Maps listings. Please deposit security guarantee of ₹3,000 to initiate VIP account tasks. Transfer to merchant ID: task-hr-deposit@ybl within 10 mins.';
+      vpaInput.value = 'task-hr-deposit@ybl';
+      amountInput.value = '3,000.00';
+      contextSelect.value = 'wfh';
+    });
+  }
+
+  if (presetQr && evidenceInput && vpaInput && amountInput && contextSelect) {
+    presetQr.addEventListener('click', () => {
+      evidenceInput.value = 'Sir I am Major Vikram Rathore from Pune Cantt. I am buying your sofa on OLX. My army account cannot direct transfer, so scan this QR and enter your 6-digit UPI PIN to receive ₹18,000 instant credit into your State Bank account.';
+      vpaInput.value = 'armypay-clearing99@icici';
+      amountInput.value = '18,000.00';
+      contextSelect.value = 'olx';
+    });
+  }
+
+  // Clear button
+  const clearBtn = document.getElementById('clear-text-btn');
+  if (clearBtn && evidenceInput) {
+    clearBtn.addEventListener('click', () => {
+      evidenceInput.value = '';
+      evidenceInput.focus();
+    });
+  }
+
+  // Channel radio chips toggle
+  const channelGroup = document.getElementById('channel-group');
+  if (channelGroup) {
+    const buttons = channelGroup.querySelectorAll('button');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => {
+          b.className = 'px-space-md py-1.5 rounded-full font-label-badge text-label-badge bg-surface-container-low text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-1.5';
+          const icon = b.querySelector('.material-symbols-outlined');
+          if (icon) icon.style.fontVariationSettings = "'FILL' 0";
+        });
+        btn.className = 'px-space-md py-1.5 rounded-full font-label-badge text-label-badge bg-primary text-on-primary font-bold transition-all flex items-center gap-1.5 shadow-sm';
+        const activeIcon = btn.querySelector('.material-symbols-outlined');
+        if (activeIcon) activeIcon.style.fontVariationSettings = "'FILL' 1";
+      });
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.2)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-body-sm text-[11px] leading-tight">Dashboard</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="statements" href="#"><span class="material-symbols-outlined text-[22px]">receipt_long</span><span class="font-body-sm text-[11px] leading-tight">Statements</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-1 transition-colors text-primary font-semibold" data-path="paysentry" href="#"><span class="material-symbols-outlined text-[22px]">security</span><span class="font-body-sm text-[11px] leading-tight">PaySentry</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="risk-intel" href="#"><span class="material-symbols-outlined text-[22px]">monitoring</span><span class="font-body-sm text-[11px] leading-tight">Risk Intel</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-1 text-on-surface-variant hover:text-on-surface transition-colors" data-path="assistant" href="#"><span class="material-symbols-outlined text-[22px]">neurology</span><span class="font-body-sm text-[11px] leading-tight">Assistant</span></a></div></nav></body></html>
